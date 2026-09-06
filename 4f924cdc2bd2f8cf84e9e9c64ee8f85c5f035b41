@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "352e311c_a249a138",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-09-06T21:51:34Z",
+      "side": 1,
+      "message": "Also backed by upstream using this compatible for PMK8550.",
+      "revId": "4f924cdc2bd2f8cf84e9e9c64ee8f85c5f035b41",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
