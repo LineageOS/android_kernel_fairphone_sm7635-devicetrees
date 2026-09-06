@@ -49,3 +49,17 @@
     status = "okay";
     };
 };
+
+&ramoops_mem {
+	status = "disabled";
+};
+
+&reserved_memory {
+	ramoops_region@81f20000 {
+		compatible = "ramoops";
+		reg = <0x0 0x81f20000 0x0 0x400000>;
+		console-size = <0x200000>;
+		pmsg-size = <0x200000>;
+		no-map;
+	};
+};
