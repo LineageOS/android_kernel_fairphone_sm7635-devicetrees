@@ -69,6 +69,24 @@
       "parentUuid": "7a8b2d76_a21e5abb",
       "revId": "7420dc04bcd02bda3783a09835d48b2a2cdccb74",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6673a9eb_8959975f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-09-08T23:41:34Z",
+      "side": 1,
+      "message": "It looks like it is only recommended to be disabled if the product has less than 16GB of RAM, at least per moto: https://github.com/MotorolaMobilityLLC/kernel-devicetree/commit/ee6f45e6656e54ad6f4111bc4016c44c1f9a49ca\n\nWish they\u0027d publish the power results for each memory config they tested with though.",
+      "parentUuid": "bc8ba5d1_513546d5",
+      "revId": "7420dc04bcd02bda3783a09835d48b2a2cdccb74",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
