@@ -16,6 +16,23 @@
       "message": "FP6:/ # cat /proc/meminfo\nMemTotal:        7536600 kB\n\n-\u003e\n\nFP6:/ # cat /proc/meminfo\nMemTotal:       11644876 kB",
       "revId": "7420dc04bcd02bda3783a09835d48b2a2cdccb74",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2b89537_eb9c9418",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-09-08T08:53:37Z",
+      "side": 1,
+      "message": "Shouldn\u0027t we just push this to the common kernel deleting the node? We already do this for other common kernels",
+      "revId": "7420dc04bcd02bda3783a09835d48b2a2cdccb74",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
