@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a26de937_d947a51b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-09-08T01:39:40Z",
+      "side": 1,
+      "message": "FP6:/ # cat /proc/meminfo\nMemTotal:        7536600 kB\n\n-\u003e\n\nFP6:/ # cat /proc/meminfo\nMemTotal:       11644876 kB",
+      "revId": "7420dc04bcd02bda3783a09835d48b2a2cdccb74",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
