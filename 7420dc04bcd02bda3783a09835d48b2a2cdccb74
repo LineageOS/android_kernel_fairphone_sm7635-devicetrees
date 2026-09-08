@@ -51,6 +51,24 @@
       "parentUuid": "f2b89537_eb9c9418",
       "revId": "7420dc04bcd02bda3783a09835d48b2a2cdccb74",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc8ba5d1_513546d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-09-08T12:38:42Z",
+      "side": 1,
+      "message": "PASR is suggested to be disabled even by qcom, most if not all lineage devices don\u0027t ship the userspace side of it",
+      "parentUuid": "7a8b2d76_a21e5abb",
+      "revId": "7420dc04bcd02bda3783a09835d48b2a2cdccb74",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
