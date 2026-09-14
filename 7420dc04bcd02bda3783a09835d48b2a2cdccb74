@@ -87,6 +87,24 @@
       "parentUuid": "bc8ba5d1_513546d5",
       "revId": "7420dc04bcd02bda3783a09835d48b2a2cdccb74",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d3ccf2b_d906b867",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37990
+      },
+      "writtenOn": "2026-09-14T16:27:55Z",
+      "side": 1,
+      "message": "@akoskovich@pm.me Was also curious and did my own measurement on a FP6 patched to allow offlining up to 3 of the 8GB. I got a repeatable ~550uW/3GiB at 28C at the port, so with all losses included. It will probably be 10x that on a very hot day and different for the FP6+, but either way totally insignificant for battery life.",
+      "parentUuid": "6673a9eb_8959975f",
+      "revId": "7420dc04bcd02bda3783a09835d48b2a2cdccb74",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
