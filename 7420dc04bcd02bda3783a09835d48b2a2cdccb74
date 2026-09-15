@@ -123,6 +123,24 @@
       "parentUuid": "7d3ccf2b_d906b867",
       "revId": "7420dc04bcd02bda3783a09835d48b2a2cdccb74",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55812754_b4c599c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32837
+      },
+      "writtenOn": "2026-09-15T01:13:26Z",
+      "side": 1,
+      "message": "https://review.lineageos.org/c/LineageOS/android_kernel_xiaomi_sm8450-devicetrees/+/492920\n\nWhen you try to do the same thing with diwalli, you get a crash during sound initialization and, accordingly, a bootloop.\n\n:)",
+      "parentUuid": "247f3ec0_610c2a91",
+      "revId": "7420dc04bcd02bda3783a09835d48b2a2cdccb74",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
